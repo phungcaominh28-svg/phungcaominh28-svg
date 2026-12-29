@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm [Your Name]
+# Hey there! 👋 I'm Phung Cao Minh
 
 ### Computer Engineering Student | Aspiring Engineer
 
